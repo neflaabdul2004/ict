@@ -1,0 +1,41 @@
+h1{
+    
+    text-align: center;
+    color: #a21919;
+    
+}
+body{
+    background-color: lightskyblue;
+}
+p{
+    border: 4px;
+    border-style: solid;
+    border-color: rgb(0, 0, 0);
+    padding: 10px;
+}
+h2{ background-color: rgb(242, 222, 196);
+    text-align: center;
+    color: #a21919;
+    
+
+}
+#one{
+    
+    color: rgb(128, 17, 2);
+
+}
+th,td,table{
+    border: 3px solid lightslategray;
+}
+.two{
+    background-color: rgb(210, 171, 223);
+    border: 3px solid black;
+    margin: 30px;
+    padding: 10px;
+}
+tr,th,table{
+    border: 3px;
+    padding: 1px;
+    
+
+}
